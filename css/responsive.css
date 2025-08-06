@@ -1,0 +1,46 @@
+@media (max-width: 2560px) {
+    .icon,
+    .menu,
+    .logo img {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    h2, h3 {
+        font-size: 18px;
+    }
+    
+    .ul-list li,
+    .logo h3 {
+        display: none;
+    }
+
+    .icon,
+    .logo img {
+        display: block;
+    }
+
+    .logo a h2 {
+        font-size: 18px;
+    }
+
+    #content-area {
+        padding: 50px 20px;
+    }
+
+    #home img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media (max-width: 350px) {
+    .logo a h3 {
+        font-size: 16px;
+    }
+}

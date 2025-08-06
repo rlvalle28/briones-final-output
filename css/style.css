@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+/* variables */
+:root {
+    --white: #ffffff;
+    --black: #000;
+    --maroon: #C81F25;
+    --offwhite: #f5f5f5;
+    --red: red;
+    --blue: #007bff;
+}
+
+h1, h2, h3, p {
+    color: var(--offwhite);
+}
+
+p {
+    font-size: 18px;
+}
+
+.main-container {
+    max-width: 2560px;
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.flex-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.d-flex-center {
+    justify-content: center;
+}
+
+.d-flex-align-center {
+    align-items: center;
+}
+
+.d-flex-space-between {
+    justify-content: space-between;
+}
+
+.justify-left {
+    justify-content: left;
+}
+
+.align-start {
+    align-items: start;
+}
+
+.gap-20 {
+    gap: 20px;
+}
+
+.p-1 {
+    padding: 10px 0;
+}
+
+.p-20 {
+    padding: 20px;
+}
+
+.h-100 {
+    height: 100vh;
+}
+
+/* header */
+
+nav {
+    background: var(--black);
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+}
+
+.ul-list a {
+    position: relative;
+}
+
+.ul-list a:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    background: var(--offwhite);
+    width: 0;
+    height: 2px;
+    transition: 0.4s ease-in-out;
+}
+
+#icon-burger{
+    cursor: pointer;
+}
+
+.menu {
+    position: absolute;
+    z-index: 999;
+}
+
+.ul-list li:hover a:before {
+    width: 100%;
+}
+
+.logo a,
+ul li a  {
+    text-decoration: none;
+    color: var(--offwhite);
+}
+
+ul li {
+    list-style: none;
+}
+
+.ul-list .icon {
+    position: relative;
+}
+
+.ul-list .line:after {
+    content: '';
+    background: var(--offwhite);
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 1px;
+    width: 40px;
+    transition: 0.5s ease-in-out;
+}
+
+.ul-list .line1:after {
+    content: '';
+    background: var(--offwhite);
+    position: absolute; 
+    top: 5px;
+    right: 0;
+    height: 1px;
+    width: 35px;
+    transition: 0.5s ease-in-out;
+}
+
+.ul-list .line2:after {
+    content: '';
+    background: var(--offwhite);
+    position: absolute; 
+    top: 10px;
+    right: 0;
+    height: 1px;
+    width: 35px;
+    transition: 0.5s ease-in-out;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Activate this CSS when the header is clicked using a JavaScript function. */
+/* activate the icon burger toggle */
+.menu.active {
+    display: block !important;
+    background: var(--black);
+    position: absolute;
+    left: 0;
+    top: 65px;
+    width: 100%;
+    z-index: 999 !important;
+}
+
+.menu li a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+/* activate humburger icon */
+.icon.active .line:after {
+    transform: rotate(45deg);
+    transition: 0.5s ease-in-out;
+    width: 30px;
+}
+
+.icon.active .line1:after {
+    transform: rotate(-50deg);
+    top: 0;
+    transition: 0.5s ease-in-out;
+    width: 30px;
+}
+
+.icon.active .line2:after {
+    display: none;
+    transition: 0.5s ease-in-out;
+}
+
+/* banner */
+
+#banner {
+    background: url(../images/test.jpg) center center / cover no-repeat;
+    position: relative;
+    min-height: 100vh; /* set full screen height */
+}
+
+#banner:before {
+    content: '';
+    position: absolute;
+    background: var(--black);
+    opacity: 0.2;
+    width: 100%;
+    height: 100%;
+}
+
+#banner .main-container {
+    padding: 20px;
+}
+
+/* content-area */
+#content-area {
+    padding: 100px;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    overflow: hidden;
+}
+
+/* home */
+#home img {
+    width: 250px;
+    height: 250px;
+    aspect-ratio: auto;
+    border-radius: 50%;
+}
+
+/* contact */
+#contact a {
+    color: var(--black);
+    text-decoration: none;
+    position: relative;
+}
+
+#contact p {
+    color: var(--black);
+    position: relative;
+    display: inline-block;
+    background-image: linear-gradient(to right, white 50%, black 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: background-position 0.5s ease;
+    }
+
+#contact p:hover {
+    background-position: left bottom;
+}
+
+/* gallery */
+
+#gallery {
+  width: auto;
+}
+
+#gallery .card {
+    position: relative;
+    overflow: hidden;
+}
+
+#gallery img {
+  width: 300px;
+  height: 250px;
+  object-fit: cover;
+  /* aspect-ratio: 16 / 9; */
+  border-radius: 30px;
+}
+
+#gallery .description {
+    position: absolute;
+    content: 'test';
+    left: 0;
+    top: 0;
+     background: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    opacity: 0;
+}
+
+#gallery .description:hover {
+    opacity: 1;
+}
+
+
+
+
+
